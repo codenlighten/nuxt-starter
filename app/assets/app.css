@@ -1,0 +1,19 @@
+/* The same small stylesheet in all three starters. */
+:root { color-scheme: light dark; --fg: #1a1a1a; --bg: #fafafa; --muted: #666; --line: #ddd; --accent: #2457d6; --err: #b3261e; }
+@media (prefers-color-scheme: dark) { :root { --fg: #eee; --bg: #121212; --muted: #9a9a9a; --line: #333; --accent: #7aa2ff; --err: #ff8a80; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+main { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; }
+h1 { font-size: 1.5rem; margin: 0 0 1.5rem; }
+form { display: grid; gap: .75rem; margin-bottom: 2rem; }
+label { display: grid; gap: .25rem; font-weight: 600; }
+input, textarea { font: inherit; padding: .5rem; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: inherit; }
+button { justify-self: start; font: inherit; padding: .5rem 1rem; border: 0; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer; }
+button:disabled { opacity: .6; }
+.error { color: var(--err); font-weight: 400; font-size: .9rem; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { padding: .75rem 0; border-top: 1px solid var(--line); }
+li h2 { font-size: 1rem; margin: 0; }
+li p { margin: .25rem 0 0; white-space: pre-wrap; }
+time { color: var(--muted); font-size: .85rem; }
+.empty { color: var(--muted); }
