@@ -54,3 +54,7 @@ Needs Node 24 (22.13+ works). `node:sqlite` prints an experimental warning on No
 `dev`, `build`, `start`, `test` (Vitest), `test:e2e` (Playwright, builds first in CI), `typecheck`, and `npx eslint .`.
 
 How this starter compares with the Next.js, Nuxt and SvelteKit starters, measured: `COMPARISON.md`, kept with the benchmark (not in this repository).
+
+## Licence
+
+MIT. See `LICENSE`.
